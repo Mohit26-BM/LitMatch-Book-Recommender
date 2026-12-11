@@ -49,7 +49,7 @@ No API keys are needed.
 
 ## Data preparation
 
-`Books_Recommendation.ipynb` and `Sentiment_Analysis.ipynb` show how the book list, labels and emotion scores were produced. `Vector_Search.ipynb` is an earlier experiment with Google embeddings and is not used by the app.
+`Books_Recommendation.ipynb` and `Sentiment_Analysis.ipynb` show how the book list, labels and emotion scores were produced.
 
 ## What was wrong in the first version
 
